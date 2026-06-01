@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+langchain
+langgraph
+crewai
+python-dotenv
+pydantic
+chromadb
+tiktoken
